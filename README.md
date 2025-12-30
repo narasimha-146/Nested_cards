@@ -42,12 +42,12 @@ src/
 
 ### 1️⃣ Clone the repository
 ```bash
-git clone https://github.com/USERNAME/REPOSITORY-NAME.git
+git clone https://github.com/narasimha-146/Nested_cards.git
 ```
 
 ### 2️⃣ Navigate to the project folder
 ```bash
-cd REPOSITORY-NAME
+cd Nested_cards
 ```
 
 ### 3️⃣ Install dependencies
@@ -61,7 +61,7 @@ npm start
 ```
 
 The app will run on:  
-👉 `http://localhost:3000`
+👉 `http://localhost:5173`
 
 ---
 
@@ -92,8 +92,8 @@ The app will run on:
 ## 👤 Author
 
 **Your Name**  
-- GitHub: https://github.com/USERNAME  
-- LinkedIn: https://linkedin.com/in/YOUR-PROFILE
+- GitHub: https://github.com/narasimha-146
+- LinkedIn: www.linkedin.com/in/varaha-narasimha-rao-chinni
 
 ---
 
