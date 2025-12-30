@@ -7,30 +7,44 @@ const App = () => {
   const addRootCard = () => {
     const newCard = {
       id: Date.now(),
-      title: "New Project",
+      title: `Root Card ${rootCards.length + 1}`,
       children: [],
       showchild: true,
     };
     setRootCards([...rootCards, newCard]);
   };
 
+
   const addChildCard = (parentId) => {
     const updateCards = (cards) => {
       return cards.map(card => {
         if (card.id === parentId) {
+          const childNumber = card.children.length + 1;
+
           const newChild = {
             id: Date.now(),
-            title: "New Sub-task",
+            title: `Child Card ${childNumber}`,
             children: [],
             showchild: true,
           };
-          return { ...card, children: [...card.children, newChild], showchild: true };
+
+          return {
+            ...card,
+            children: [...card.children, newChild],
+            showchild: true,
+          };
         }
-        return { ...card, children: updateCards(card.children) };
+
+        return {
+          ...card,
+          children: updateCards(card.children),
+        };
       });
     };
+
     setRootCards(updateCards(rootCards));
   };
+
 
   const toggleShowChild = (cardId) => {
     const toggle = (cards) => {
@@ -91,7 +105,7 @@ const App = () => {
           <button className="btn-primary" onClick={addRootCard}>+ Add Root Card</button>
         </div>
       </nav>
-     
+
       <main className="card-feed">
         {rootCards.map(card => <Card key={card.id} card={card} />)}
       </main>
