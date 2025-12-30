@@ -1,16 +1,102 @@
-# React + Vite
+# 🌳 Nested Cards Tree UI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern **React-based Nested Cards (Tree View) application** that allows users to dynamically create and manage hierarchical parent–child structures. The UI is clean, minimal, and inspired by professional project management tools.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## React Compiler
+- ➕ Add unlimited **root cards**
+- 🌿 Create **nested child cards** at any depth
+- 🔁 Expand / collapse child nodes
+- 📊 Displays **level depth and child count**
+- 📌 Fixed navbar (always visible)
+- 🎨 Clean white UI with subtle shadows
+- 🌲 Tree-style vertical & horizontal connectors
+- ⚡ Fast and responsive React rendering
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Frontend:** React (Hooks)
+- **Styling:** Pure CSS
+- **State Management:** React `useState`
+- **Version Control:** Git & GitHub
+
+---
+
+## 📂 Project Structure
+
+```
+src/
+├── App.jsx
+├── App.css
+├── index.js
+└── index.css
+```
+
+---
+
+## ▶️ How to Run Locally
+
+### 1️⃣ Clone the repository
+```bash
+git clone https://github.com/USERNAME/REPOSITORY-NAME.git
+```
+
+### 2️⃣ Navigate to the project folder
+```bash
+cd REPOSITORY-NAME
+```
+
+### 3️⃣ Install dependencies
+```bash
+npm install
+```
+
+### 4️⃣ Start the application
+```bash
+npm start
+```
+
+The app will run on:  
+👉 `http://localhost:3000`
+
+---
+
+## 🧠 Architecture Overview
+
+- Uses a **recursive tree data structure** for cards.
+- Each card contains:
+  - `id`
+  - `title`
+  - `children[]`
+  - `showchild`
+- Cards are rendered recursively for unlimited nesting.
+- Tree connectors are drawn using CSS pseudo-elements.
+- Navbar remains fixed for better usability during scrolling.
+
+---
+
+## 🔮 Future Enhancements
+
+- ✏️ Editable card titles
+- 💾 Save data to LocalStorage or backend
+- 🎞️ Expand/collapse animations
+- 🖱️ Drag-and-drop reordering
+- 🌙 Dark mode
+
+---
+
+## 👤 Author
+
+**Your Name**  
+- GitHub: https://github.com/USERNAME  
+- LinkedIn: https://linkedin.com/in/YOUR-PROFILE
+
+---
+
+## 📄 License
+
+This project is licensed under the **MIT License**.
